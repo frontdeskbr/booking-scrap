@@ -1,27 +1,22 @@
 {
   "name": "The Falls Hotel",
   "url": "https://www.booking.com/hotel/br/the-falls.pt-br.html",
-  "updatedAt": "2026-11-30T08:13:22.062Z",
+  "updatedAt": "2026-12-01T01:57:28.603Z",
   "currency": "BRL",
   "adults": 2,
   "rooms": 1,
   "nights": 1,
   "approximate": true,
   "rates": {
-    "2026-11-29": {
-      "price": 704,
-      "approx": true,
-      "display": "704"
-    },
     "2026-11-30": {
       "price": 616,
       "approx": true,
       "display": "616"
     },
     "2026-12-01": {
-      "price": 673,
+      "price": 718,
       "approx": true,
-      "display": "673"
+      "display": "718"
     },
     "2026-12-02": {
       "price": 718,
@@ -39,9 +34,9 @@
       "display": "858"
     },
     "2026-12-05": {
-      "price": 753,
+      "price": 803,
       "approx": true,
-      "display": "753"
+      "display": "803"
     },
     "2026-12-06": {
       "price": 701,
@@ -134,19 +129,19 @@
       "display": "758"
     },
     "2026-12-24": {
-      "price": null,
+      "price": 1400,
       "approx": true,
-      "display": "—"
+      "display": "1,4K"
     },
     "2026-12-25": {
-      "price": null,
+      "price": 1300,
       "approx": true,
-      "display": "—"
+      "display": "1,3K"
     },
     "2026-12-26": {
-      "price": null,
+      "price": 1100,
       "approx": true,
-      "display": "—"
+      "display": "1,1K"
     },
     "2026-12-27": {
       "price": 876,
@@ -159,14 +154,14 @@
       "display": "876"
     },
     "2026-12-29": {
-      "price": null,
+      "price": 2700,
       "approx": true,
-      "display": "—"
+      "display": "2,7K"
     },
     "2026-12-30": {
-      "price": null,
+      "price": 2800,
       "approx": true,
-      "display": "—"
+      "display": "2,8K"
     },
     "2026-12-31": {
       "price": null,
@@ -299,14 +294,14 @@
       "display": "851"
     },
     "2027-01-26": {
-      "price": 851,
+      "price": 910,
       "approx": true,
-      "display": "851"
+      "display": "910"
     },
     "2027-01-27": {
-      "price": 851,
+      "price": 910,
       "approx": true,
-      "display": "851"
+      "display": "910"
     },
     "2027-01-28": {
       "price": 851,
