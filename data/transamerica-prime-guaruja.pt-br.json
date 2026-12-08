@@ -1,18 +1,13 @@
 {
   "name": "Transamerica Prime Guarujá",
   "url": "https://www.booking.com/hotel/br/transamerica-prime-guaruja.pt-br.html",
-  "updatedAt": "2026-12-07T08:02:56.522Z",
+  "updatedAt": "2026-12-08T01:57:44.278Z",
   "currency": "BRL",
   "adults": 2,
   "rooms": 1,
   "nights": 1,
   "approximate": true,
   "rates": {
-    "2026-12-06": {
-      "price": 1000,
-      "approx": true,
-      "display": "1K"
-    },
     "2026-12-07": {
       "price": 1000,
       "approx": true,
@@ -219,14 +214,14 @@
       "display": "1,6K"
     },
     "2027-01-17": {
-      "price": 1400,
+      "price": 1300,
       "approx": true,
-      "display": "1,4K"
+      "display": "1,3K"
     },
     "2027-01-18": {
-      "price": 1400,
+      "price": 1300,
       "approx": true,
-      "display": "1,4K"
+      "display": "1,3K"
     },
     "2027-01-19": {
       "price": null,
@@ -234,14 +229,14 @@
       "display": "—"
     },
     "2027-01-20": {
-      "price": 1400,
+      "price": 1300,
       "approx": true,
-      "display": "1,4K"
+      "display": "1,3K"
     },
     "2027-01-21": {
-      "price": 1400,
+      "price": 1300,
       "approx": true,
-      "display": "1,4K"
+      "display": "1,3K"
     },
     "2027-01-22": {
       "price": 1400,
@@ -254,29 +249,29 @@
       "display": "1,6K"
     },
     "2027-01-24": {
-      "price": 1400,
+      "price": 1300,
       "approx": true,
-      "display": "1,4K"
+      "display": "1,3K"
     },
     "2027-01-25": {
-      "price": 1400,
+      "price": 1300,
       "approx": true,
-      "display": "1,4K"
+      "display": "1,3K"
     },
     "2027-01-26": {
-      "price": 1400,
+      "price": 1300,
       "approx": true,
-      "display": "1,4K"
+      "display": "1,3K"
     },
     "2027-01-27": {
-      "price": 1400,
+      "price": 1300,
       "approx": true,
-      "display": "1,4K"
+      "display": "1,3K"
     },
     "2027-01-28": {
-      "price": 1400,
+      "price": 1300,
       "approx": true,
-      "display": "1,4K"
+      "display": "1,3K"
     },
     "2027-01-29": {
       "price": 1400,
@@ -289,9 +284,9 @@
       "display": "1,6K"
     },
     "2027-01-31": {
-      "price": 1400,
+      "price": 1300,
       "approx": true,
-      "display": "1,4K"
+      "display": "1,3K"
     },
     "2027-02-01": {
       "price": 1300,
