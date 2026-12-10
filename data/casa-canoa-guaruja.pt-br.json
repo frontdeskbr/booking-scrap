@@ -1,37 +1,32 @@
 {
   "name": "Casa Canoa",
   "url": "https://www.booking.com/hotel/br/casa-canoa-guaruja.pt-br.html",
-  "updatedAt": "2026-12-10T02:58:34.532Z",
+  "updatedAt": "2026-12-10T22:34:56.370Z",
   "currency": "BRL",
   "adults": 2,
   "rooms": 1,
   "nights": 1,
   "approximate": true,
   "rates": {
-    "2026-12-09": {
-      "price": 655,
-      "approx": true,
-      "display": "655"
-    },
     "2026-12-10": {
-      "price": 748,
+      "price": 608,
       "approx": true,
-      "display": "748"
+      "display": "608"
     },
     "2026-12-11": {
-      "price": 748,
+      "price": 759,
       "approx": true,
-      "display": "748"
+      "display": "759"
     },
     "2026-12-12": {
-      "price": 748,
+      "price": 759,
       "approx": true,
-      "display": "748"
+      "display": "759"
     },
     "2026-12-13": {
-      "price": 748,
+      "price": 608,
       "approx": true,
-      "display": "748"
+      "display": "608"
     },
     "2026-12-14": {
       "price": null,
@@ -44,19 +39,19 @@
       "display": "—"
     },
     "2026-12-16": {
-      "price": 748,
+      "price": 608,
       "approx": true,
-      "display": "748"
+      "display": "608"
     },
     "2026-12-17": {
-      "price": 748,
+      "price": 608,
       "approx": true,
-      "display": "748"
+      "display": "608"
     },
     "2026-12-18": {
-      "price": 1000,
+      "price": 818,
       "approx": true,
-      "display": "1K"
+      "display": "818"
     },
     "2026-12-19": {
       "price": null,
@@ -74,44 +69,44 @@
       "display": "—"
     },
     "2026-12-22": {
-      "price": 1000,
+      "price": 842,
       "approx": true,
-      "display": "1K"
+      "display": "842"
     },
     "2026-12-23": {
+      "price": 842,
+      "approx": true,
+      "display": "842"
+    },
+    "2026-12-24": {
       "price": 1000,
       "approx": true,
       "display": "1K"
     },
-    "2026-12-24": {
-      "price": 1300,
-      "approx": true,
-      "display": "1,3K"
-    },
     "2026-12-25": {
-      "price": 1300,
+      "price": 1100,
       "approx": true,
-      "display": "1,3K"
+      "display": "1,1K"
     },
     "2026-12-26": {
-      "price": 2200,
+      "price": 1500,
       "approx": true,
-      "display": "2,2K"
+      "display": "1,5K"
     },
     "2026-12-27": {
-      "price": 2500,
+      "price": 1700,
       "approx": true,
-      "display": "2,5K"
+      "display": "1,7K"
     },
     "2026-12-28": {
-      "price": 3300,
+      "price": 2700,
       "approx": true,
-      "display": "3,3K"
+      "display": "2,7K"
     },
     "2026-12-29": {
-      "price": 2800,
+      "price": 2600,
       "approx": true,
-      "display": "2,8K"
+      "display": "2,6K"
     },
     "2026-12-30": {
       "price": 2800,
@@ -119,39 +114,39 @@
       "display": "2,8K"
     },
     "2026-12-31": {
-      "price": 2800,
+      "price": 3000,
       "approx": true,
-      "display": "2,8K"
+      "display": "3K"
     },
     "2027-01-01": {
-      "price": 2700,
+      "price": 2900,
       "approx": true,
-      "display": "2,7K"
+      "display": "2,9K"
     },
     "2027-01-02": {
-      "price": 2700,
+      "price": 2600,
       "approx": true,
-      "display": "2,7K"
+      "display": "2,6K"
     },
     "2027-01-03": {
-      "price": 2200,
+      "price": 1900,
       "approx": true,
-      "display": "2,2K"
+      "display": "1,9K"
     },
     "2027-01-04": {
-      "price": 1800,
+      "price": 1600,
       "approx": true,
-      "display": "1,8K"
+      "display": "1,6K"
     },
     "2027-01-05": {
-      "price": 1500,
+      "price": 1400,
       "approx": true,
-      "display": "1,5K"
+      "display": "1,4K"
     },
     "2027-01-06": {
-      "price": 1000,
+      "price": 1200,
       "approx": true,
-      "display": "1K"
+      "display": "1,2K"
     },
     "2027-01-07": {
       "price": 1000,
