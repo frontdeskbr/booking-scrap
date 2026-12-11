@@ -1,22 +1,17 @@
 {
   "name": "Senses Praia",
   "url": "https://www.booking.com/hotel/br/senses-praia.pt-br.html",
-  "updatedAt": "2026-12-10T22:36:17.627Z",
+  "updatedAt": "2026-12-11T15:01:08.779Z",
   "currency": "BRL",
   "adults": 2,
   "rooms": 1,
   "nights": 1,
   "approximate": true,
   "rates": {
-    "2026-12-10": {
-      "price": 330,
-      "approx": true,
-      "display": "330"
-    },
     "2026-12-11": {
-      "price": 448,
+      "price": null,
       "approx": true,
-      "display": "448"
+      "display": "—"
     },
     "2026-12-12": {
       "price": 709,
