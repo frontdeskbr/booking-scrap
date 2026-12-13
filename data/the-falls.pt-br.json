@@ -1,18 +1,13 @@
 {
   "name": "The Falls Hotel",
   "url": "https://www.booking.com/hotel/br/the-falls.pt-br.html",
-  "updatedAt": "2026-12-12T09:31:06.806Z",
+  "updatedAt": "2026-12-13T04:22:15.934Z",
   "currency": "BRL",
   "adults": 2,
   "rooms": 1,
   "nights": 1,
   "approximate": true,
   "rates": {
-    "2026-12-11": {
-      "price": 1000,
-      "approx": true,
-      "display": "1K"
-    },
     "2026-12-12": {
       "price": 879,
       "approx": true,
