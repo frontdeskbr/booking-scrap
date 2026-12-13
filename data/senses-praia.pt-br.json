@@ -1,22 +1,17 @@
 {
   "name": "Senses Praia",
   "url": "https://www.booking.com/hotel/br/senses-praia.pt-br.html",
-  "updatedAt": "2026-12-13T04:23:19.611Z",
+  "updatedAt": "2026-12-13T21:29:29.967Z",
   "currency": "BRL",
   "adults": 2,
   "rooms": 1,
   "nights": 1,
   "approximate": true,
   "rates": {
-    "2026-12-12": {
-      "price": null,
-      "approx": true,
-      "display": "—"
-    },
     "2026-12-13": {
-      "price": 448,
+      "price": 496,
       "approx": true,
-      "display": "448"
+      "display": "496"
     },
     "2026-12-14": {
       "price": 448,
@@ -34,19 +29,19 @@
       "display": "496"
     },
     "2026-12-17": {
-      "price": 893,
+      "price": 590,
       "approx": true,
-      "display": "893"
+      "display": "590"
     },
     "2026-12-18": {
-      "price": 893,
+      "price": 590,
       "approx": true,
-      "display": "893"
+      "display": "590"
     },
     "2026-12-19": {
-      "price": 894,
+      "price": 650,
       "approx": true,
-      "display": "894"
+      "display": "650"
     },
     "2026-12-20": {
       "price": 709,
@@ -99,14 +94,14 @@
       "display": "813"
     },
     "2026-12-30": {
-      "price": null,
+      "price": 885,
       "approx": true,
-      "display": "—"
+      "display": "885"
     },
     "2026-12-31": {
-      "price": null,
+      "price": 2900,
       "approx": true,
-      "display": "—"
+      "display": "2,9K"
     },
     "2027-01-01": {
       "price": null,
@@ -119,9 +114,9 @@
       "display": "—"
     },
     "2027-01-03": {
-      "price": null,
+      "price": 645,
       "approx": true,
-      "display": "—"
+      "display": "645"
     },
     "2027-01-04": {
       "price": null,
@@ -254,14 +249,14 @@
       "display": "—"
     },
     "2027-01-30": {
-      "price": null,
+      "price": 710,
       "approx": true,
-      "display": "—"
+      "display": "710"
     },
     "2027-01-31": {
-      "price": 894,
+      "price": 710,
       "approx": true,
-      "display": "894"
+      "display": "710"
     },
     "2027-02-01": {
       "price": 448,
