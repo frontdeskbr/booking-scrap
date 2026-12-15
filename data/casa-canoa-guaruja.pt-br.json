@@ -1,18 +1,13 @@
 {
   "name": "Casa Canoa",
   "url": "https://www.booking.com/hotel/br/casa-canoa-guaruja.pt-br.html",
-  "updatedAt": "2026-12-14T13:58:38.863Z",
+  "updatedAt": "2026-12-15T13:53:26.243Z",
   "currency": "BRL",
   "adults": 2,
   "rooms": 1,
   "nights": 1,
   "approximate": true,
   "rates": {
-    "2026-12-14": {
-      "price": null,
-      "approx": true,
-      "display": "—"
-    },
     "2026-12-15": {
       "price": null,
       "approx": true,

@@ -1,18 +1,13 @@
 {
   "name": "Ilhas do Caribe",
   "url": "https://www.booking.com/hotel/br/ilhas-do-caribe.pt-br.html",
-  "updatedAt": "2026-12-14T13:59:40.210Z",
+  "updatedAt": "2026-12-15T13:54:27.886Z",
   "currency": "BRL",
   "adults": 2,
   "rooms": 1,
   "nights": 1,
   "approximate": true,
   "rates": {
-    "2026-12-14": {
-      "price": 505,
-      "approx": true,
-      "display": "505"
-    },
     "2026-12-15": {
       "price": 594,
       "approx": true,
@@ -34,14 +29,14 @@
       "display": "849"
     },
     "2026-12-19": {
-      "price": 1000,
+      "price": 907,
       "approx": true,
-      "display": "1K"
+      "display": "907"
     },
     "2026-12-20": {
-      "price": 822,
+      "price": 715,
       "approx": true,
-      "display": "822"
+      "display": "715"
     },
     "2026-12-21": {
       "price": 715,
@@ -74,19 +69,19 @@
       "display": "1,1K"
     },
     "2026-12-27": {
-      "price": 1800,
+      "price": 1100,
       "approx": true,
-      "display": "1,8K"
+      "display": "1,1K"
     },
     "2026-12-28": {
-      "price": 1900,
+      "price": 1600,
       "approx": true,
-      "display": "1,9K"
+      "display": "1,6K"
     },
     "2026-12-29": {
-      "price": 2100,
+      "price": 2300,
       "approx": true,
-      "display": "2,1K"
+      "display": "2,3K"
     },
     "2026-12-30": {
       "price": 2200,
@@ -134,9 +129,9 @@
       "display": "1,1K"
     },
     "2027-01-08": {
-      "price": 1200,
+      "price": 1100,
       "approx": true,
-      "display": "1,2K"
+      "display": "1,1K"
     },
     "2027-01-09": {
       "price": 1100,
@@ -209,9 +204,9 @@
       "display": "966"
     },
     "2027-01-23": {
-      "price": 881,
+      "price": 974,
       "approx": true,
-      "display": "881"
+      "display": "974"
     },
     "2027-01-24": {
       "price": 757,

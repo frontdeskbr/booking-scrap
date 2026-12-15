@@ -1,18 +1,13 @@
 {
   "name": "Senses Praia",
   "url": "https://www.booking.com/hotel/br/senses-praia.pt-br.html",
-  "updatedAt": "2026-12-14T14:00:00.709Z",
+  "updatedAt": "2026-12-15T13:54:48.400Z",
   "currency": "BRL",
   "adults": 2,
   "rooms": 1,
   "nights": 1,
   "approximate": true,
   "rates": {
-    "2026-12-14": {
-      "price": 448,
-      "approx": true,
-      "display": "448"
-    },
     "2026-12-15": {
       "price": 496,
       "approx": true,
@@ -24,14 +19,14 @@
       "display": "496"
     },
     "2026-12-17": {
-      "price": 590,
+      "price": 448,
       "approx": true,
-      "display": "590"
+      "display": "448"
     },
     "2026-12-18": {
-      "price": 590,
+      "price": 448,
       "approx": true,
-      "display": "590"
+      "display": "448"
     },
     "2026-12-19": {
       "price": 650,
@@ -44,9 +39,9 @@
       "display": "709"
     },
     "2026-12-21": {
-      "price": 709,
+      "price": 893,
       "approx": true,
-      "display": "709"
+      "display": "893"
     },
     "2026-12-22": {
       "price": 709,
@@ -59,9 +54,9 @@
       "display": "709"
     },
     "2026-12-24": {
-      "price": 1400,
+      "price": null,
       "approx": true,
-      "display": "1,4K"
+      "display": "—"
     },
     "2026-12-25": {
       "price": null,
@@ -74,19 +69,19 @@
       "display": "—"
     },
     "2026-12-27": {
-      "price": 645,
+      "price": 813,
       "approx": true,
-      "display": "645"
+      "display": "813"
     },
     "2026-12-28": {
-      "price": 813,
+      "price": 1300,
       "approx": true,
-      "display": "813"
+      "display": "1,3K"
     },
     "2026-12-29": {
-      "price": 813,
+      "price": 1300,
       "approx": true,
-      "display": "813"
+      "display": "1,3K"
     },
     "2026-12-30": {
       "price": 885,
@@ -94,9 +89,9 @@
       "display": "885"
     },
     "2026-12-31": {
-      "price": 2900,
+      "price": null,
       "approx": true,
-      "display": "2,9K"
+      "display": "—"
     },
     "2027-01-01": {
       "price": null,
@@ -109,9 +104,9 @@
       "display": "—"
     },
     "2027-01-03": {
-      "price": 645,
+      "price": null,
       "approx": true,
-      "display": "645"
+      "display": "—"
     },
     "2027-01-04": {
       "price": null,
