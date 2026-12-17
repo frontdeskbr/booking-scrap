@@ -1,18 +1,13 @@
 {
   "name": "Transamerica Prime Guarujá",
   "url": "https://www.booking.com/hotel/br/transamerica-prime-guaruja.pt-br.html",
-  "updatedAt": "2026-12-17T05:48:38.564Z",
+  "updatedAt": "2026-12-17T12:59:07.830Z",
   "currency": "BRL",
   "adults": 2,
   "rooms": 1,
   "nights": 1,
   "approximate": true,
   "rates": {
-    "2026-12-16": {
-      "price": 1000,
-      "approx": true,
-      "display": "1K"
-    },
     "2026-12-17": {
       "price": 1000,
       "approx": true,
@@ -99,69 +94,69 @@
       "display": "2,8K"
     },
     "2027-01-03": {
-      "price": 1200,
+      "price": 1600,
       "approx": true,
-      "display": "1,2K"
+      "display": "1,6K"
     },
     "2027-01-04": {
-      "price": 1600,
+      "price": 1400,
       "approx": true,
-      "display": "1,6K"
+      "display": "1,4K"
     },
     "2027-01-05": {
-      "price": 1600,
+      "price": 1400,
       "approx": true,
-      "display": "1,6K"
+      "display": "1,4K"
     },
     "2027-01-06": {
-      "price": 1600,
+      "price": 1400,
       "approx": true,
-      "display": "1,6K"
+      "display": "1,4K"
     },
     "2027-01-07": {
-      "price": 1600,
+      "price": 1400,
       "approx": true,
-      "display": "1,6K"
+      "display": "1,4K"
     },
     "2027-01-08": {
-      "price": 1600,
+      "price": 1400,
       "approx": true,
-      "display": "1,6K"
+      "display": "1,4K"
     },
     "2027-01-09": {
-      "price": 1600,
+      "price": 1400,
       "approx": true,
-      "display": "1,6K"
+      "display": "1,4K"
     },
     "2027-01-10": {
-      "price": 1400,
+      "price": 1300,
       "approx": true,
-      "display": "1,4K"
+      "display": "1,3K"
     },
     "2027-01-11": {
-      "price": 1400,
+      "price": 1300,
       "approx": true,
-      "display": "1,4K"
+      "display": "1,3K"
     },
     "2027-01-12": {
-      "price": 1400,
+      "price": 1300,
       "approx": true,
-      "display": "1,4K"
+      "display": "1,3K"
     },
     "2027-01-13": {
-      "price": 1400,
+      "price": 1300,
       "approx": true,
-      "display": "1,4K"
+      "display": "1,3K"
     },
     "2027-01-14": {
-      "price": 1400,
+      "price": 1300,
       "approx": true,
-      "display": "1,4K"
+      "display": "1,3K"
     },
     "2027-01-15": {
-      "price": 1400,
+      "price": 1300,
       "approx": true,
-      "display": "1,4K"
+      "display": "1,3K"
     },
     "2027-01-16": {
       "price": 1600,
@@ -169,14 +164,14 @@
       "display": "1,6K"
     },
     "2027-01-17": {
-      "price": 1300,
+      "price": 1100,
       "approx": true,
-      "display": "1,3K"
+      "display": "1,1K"
     },
     "2027-01-18": {
-      "price": 1300,
+      "price": 1100,
       "approx": true,
-      "display": "1,3K"
+      "display": "1,1K"
     },
     "2027-01-19": {
       "price": null,
@@ -184,84 +179,84 @@
       "display": "—"
     },
     "2027-01-20": {
-      "price": 1300,
+      "price": 1100,
       "approx": true,
-      "display": "1,3K"
+      "display": "1,1K"
     },
     "2027-01-21": {
-      "price": 1300,
+      "price": 1100,
       "approx": true,
-      "display": "1,3K"
+      "display": "1,1K"
     },
     "2027-01-22": {
-      "price": 1400,
+      "price": 1100,
       "approx": true,
-      "display": "1,4K"
+      "display": "1,1K"
     },
     "2027-01-23": {
-      "price": 1600,
+      "price": 1300,
       "approx": true,
-      "display": "1,6K"
+      "display": "1,3K"
     },
     "2027-01-24": {
-      "price": 1300,
+      "price": 1100,
       "approx": true,
-      "display": "1,3K"
+      "display": "1,1K"
     },
     "2027-01-25": {
-      "price": 1300,
+      "price": 1100,
       "approx": true,
-      "display": "1,3K"
+      "display": "1,1K"
     },
     "2027-01-26": {
-      "price": 1300,
+      "price": 1100,
       "approx": true,
-      "display": "1,3K"
+      "display": "1,1K"
     },
     "2027-01-27": {
-      "price": 1300,
+      "price": 1100,
       "approx": true,
-      "display": "1,3K"
+      "display": "1,1K"
     },
     "2027-01-28": {
-      "price": 1300,
+      "price": 1100,
       "approx": true,
-      "display": "1,3K"
+      "display": "1,1K"
     },
     "2027-01-29": {
-      "price": 1400,
+      "price": 1100,
       "approx": true,
-      "display": "1,4K"
+      "display": "1,1K"
     },
     "2027-01-30": {
-      "price": 1600,
+      "price": 1300,
       "approx": true,
-      "display": "1,6K"
+      "display": "1,3K"
     },
     "2027-01-31": {
-      "price": 1300,
+      "price": 1100,
       "approx": true,
-      "display": "1,3K"
+      "display": "1,1K"
     },
     "2027-02-01": {
-      "price": 1300,
+      "price": 1100,
       "approx": true,
-      "display": "1,3K"
+      "display": "1,1K"
     },
     "2027-02-02": {
-      "price": 1300,
+      "price": 1100,
       "approx": true,
-      "display": "1,3K"
+      "display": "1,1K"
     },
     "2027-02-03": {
-      "price": 1300,
+      "price": 1100,
       "approx": true,
-      "display": "1,3K"
+      "display": "1,1K"
     },
     "2027-02-04": {
-      "price": 1300,
+      "price": 1100,
       "approx": true,
-      "display": "1,3K"
+      "display": "1,1K"
     },
     "2027-02-05": {
       "price": null,
@@ -289,79 +284,79 @@
       "display": "—"
     },
     "2027-02-10": {
-      "price": 1300,
+      "price": 1100,
       "approx": true,
-      "display": "1,3K"
+      "display": "1,1K"
     },
     "2027-02-11": {
-      "price": 1300,
+      "price": 1100,
       "approx": true,
-      "display": "1,3K"
+      "display": "1,1K"
     },
     "2027-02-12": {
-      "price": 1300,
+      "price": 1100,
       "approx": true,
-      "display": "1,3K"
+      "display": "1,1K"
     },
     "2027-02-13": {
-      "price": 1400,
+      "price": 1100,
       "approx": true,
-      "display": "1,4K"
+      "display": "1,1K"
     },
     "2027-02-14": {
-      "price": 1300,
+      "price": 1100,
       "approx": true,
-      "display": "1,3K"
+      "display": "1,1K"
     },
     "2027-02-15": {
-      "price": 1300,
+      "price": 1100,
       "approx": true,
-      "display": "1,3K"
+      "display": "1,1K"
     },
     "2027-02-16": {
-      "price": 1300,
+      "price": 1100,
       "approx": true,
-      "display": "1,3K"
+      "display": "1,1K"
     },
     "2027-02-17": {
-      "price": 1300,
+      "price": 1100,
       "approx": true,
-      "display": "1,3K"
+      "display": "1,1K"
     },
     "2027-02-18": {
-      "price": 1300,
+      "price": 1100,
       "approx": true,
-      "display": "1,3K"
+      "display": "1,1K"
     },
     "2027-02-19": {
-      "price": 1300,
+      "price": 1100,
       "approx": true,
-      "display": "1,3K"
+      "display": "1,1K"
     },
     "2027-02-20": {
-      "price": 1400,
+      "price": 1100,
       "approx": true,
-      "display": "1,4K"
+      "display": "1,1K"
     },
     "2027-02-21": {
-      "price": 1300,
+      "price": 1100,
       "approx": true,
-      "display": "1,3K"
+      "display": "1,1K"
     },
     "2027-02-22": {
-      "price": 1300,
+      "price": 1100,
       "approx": true,
-      "display": "1,3K"
+      "display": "1,1K"
     },
     "2027-02-23": {
-      "price": 1300,
+      "price": 1100,
       "approx": true,
-      "display": "1,3K"
+      "display": "1,1K"
     },
     "2027-02-24": {
-      "price": 1300,
+      "price": 1100,
       "approx": true,
-      "display": "1,3K"
+      "display": "1,1K"
     },
     "2027-02-25": {
       "price": null,
