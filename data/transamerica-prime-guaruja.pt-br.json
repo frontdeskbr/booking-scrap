@@ -1,18 +1,13 @@
 {
   "name": "Transamerica Prime Guarujá",
   "url": "https://www.booking.com/hotel/br/transamerica-prime-guaruja.pt-br.html",
-  "updatedAt": "2026-12-19T05:06:13.113Z",
+  "updatedAt": "2026-12-19T11:59:36.904Z",
   "currency": "BRL",
   "adults": 2,
   "rooms": 1,
   "nights": 1,
   "approximate": true,
   "rates": {
-    "2026-12-18": {
-      "price": 1400,
-      "approx": true,
-      "display": "1,4K"
-    },
     "2026-12-19": {
       "price": 1500,
       "approx": true,
@@ -1139,309 +1134,309 @@
       "display": "903"
     },
     "2027-08-01": {
-      "price": null,
+      "price": 817,
       "approx": true,
-      "display": "—"
+      "display": "817"
     },
     "2027-08-02": {
-      "price": null,
+      "price": 817,
       "approx": true,
-      "display": "—"
+      "display": "817"
     },
     "2027-08-03": {
-      "price": null,
+      "price": 817,
       "approx": true,
-      "display": "—"
+      "display": "817"
     },
     "2027-08-04": {
-      "price": null,
+      "price": 817,
       "approx": true,
-      "display": "—"
+      "display": "817"
     },
     "2027-08-05": {
-      "price": null,
+      "price": 817,
       "approx": true,
-      "display": "—"
+      "display": "817"
     },
     "2027-08-06": {
-      "price": null,
+      "price": 817,
       "approx": true,
-      "display": "—"
+      "display": "817"
     },
     "2027-08-07": {
-      "price": null,
+      "price": 903,
       "approx": true,
-      "display": "—"
+      "display": "903"
     },
     "2027-08-08": {
-      "price": null,
+      "price": 817,
       "approx": true,
-      "display": "—"
+      "display": "817"
     },
     "2027-08-09": {
-      "price": null,
+      "price": 817,
       "approx": true,
-      "display": "—"
+      "display": "817"
     },
     "2027-08-10": {
-      "price": null,
+      "price": 817,
       "approx": true,
-      "display": "—"
+      "display": "817"
     },
     "2027-08-11": {
-      "price": null,
+      "price": 817,
       "approx": true,
-      "display": "—"
+      "display": "817"
     },
     "2027-08-12": {
-      "price": null,
+      "price": 817,
       "approx": true,
-      "display": "—"
+      "display": "817"
     },
     "2027-08-13": {
-      "price": null,
+      "price": 817,
       "approx": true,
-      "display": "—"
+      "display": "817"
     },
     "2027-08-14": {
-      "price": null,
+      "price": 903,
       "approx": true,
-      "display": "—"
+      "display": "903"
     },
     "2027-08-15": {
-      "price": null,
+      "price": 817,
       "approx": true,
-      "display": "—"
+      "display": "817"
     },
     "2027-08-16": {
-      "price": null,
+      "price": 817,
       "approx": true,
-      "display": "—"
+      "display": "817"
     },
     "2027-08-17": {
-      "price": null,
+      "price": 817,
       "approx": true,
-      "display": "—"
+      "display": "817"
     },
     "2027-08-18": {
-      "price": null,
+      "price": 817,
       "approx": true,
-      "display": "—"
+      "display": "817"
     },
     "2027-08-19": {
-      "price": null,
+      "price": 817,
       "approx": true,
-      "display": "—"
+      "display": "817"
     },
     "2027-08-20": {
-      "price": null,
+      "price": 817,
       "approx": true,
-      "display": "—"
+      "display": "817"
     },
     "2027-08-21": {
-      "price": null,
+      "price": 903,
       "approx": true,
-      "display": "—"
+      "display": "903"
     },
     "2027-08-22": {
-      "price": null,
+      "price": 817,
       "approx": true,
-      "display": "—"
+      "display": "817"
     },
     "2027-08-23": {
-      "price": null,
+      "price": 817,
       "approx": true,
-      "display": "—"
+      "display": "817"
     },
     "2027-08-24": {
-      "price": null,
+      "price": 817,
       "approx": true,
-      "display": "—"
+      "display": "817"
     },
     "2027-08-25": {
-      "price": null,
+      "price": 817,
       "approx": true,
-      "display": "—"
+      "display": "817"
     },
     "2027-08-26": {
-      "price": null,
+      "price": 817,
       "approx": true,
-      "display": "—"
+      "display": "817"
     },
     "2027-08-27": {
-      "price": null,
+      "price": 817,
       "approx": true,
-      "display": "—"
+      "display": "817"
     },
     "2027-08-28": {
-      "price": null,
+      "price": 903,
       "approx": true,
-      "display": "—"
+      "display": "903"
     },
     "2027-08-29": {
-      "price": null,
+      "price": 817,
       "approx": true,
-      "display": "—"
+      "display": "817"
     },
     "2027-08-30": {
-      "price": null,
+      "price": 817,
       "approx": true,
-      "display": "—"
+      "display": "817"
     },
     "2027-08-31": {
-      "price": null,
+      "price": 817,
       "approx": true,
-      "display": "—"
+      "display": "817"
     },
     "2027-09-01": {
-      "price": null,
+      "price": 903,
       "approx": true,
-      "display": "—"
+      "display": "903"
     },
     "2027-09-02": {
-      "price": null,
+      "price": 903,
       "approx": true,
-      "display": "—"
+      "display": "903"
     },
     "2027-09-03": {
-      "price": null,
+      "price": 903,
       "approx": true,
-      "display": "—"
+      "display": "903"
     },
     "2027-09-04": {
-      "price": null,
+      "price": 1400,
       "approx": true,
-      "display": "—"
+      "display": "1,4K"
     },
     "2027-09-05": {
-      "price": null,
+      "price": 1400,
       "approx": true,
-      "display": "—"
+      "display": "1,4K"
     },
     "2027-09-06": {
-      "price": null,
+      "price": 1400,
       "approx": true,
-      "display": "—"
+      "display": "1,4K"
     },
     "2027-09-07": {
-      "price": null,
+      "price": 903,
       "approx": true,
-      "display": "—"
+      "display": "903"
     },
     "2027-09-08": {
-      "price": null,
+      "price": 903,
       "approx": true,
-      "display": "—"
+      "display": "903"
     },
     "2027-09-09": {
-      "price": null,
+      "price": 903,
       "approx": true,
-      "display": "—"
+      "display": "903"
     },
     "2027-09-10": {
-      "price": null,
+      "price": 903,
       "approx": true,
-      "display": "—"
+      "display": "903"
     },
     "2027-09-11": {
-      "price": null,
+      "price": 999,
       "approx": true,
-      "display": "—"
+      "display": "999"
     },
     "2027-09-12": {
-      "price": null,
+      "price": 999,
       "approx": true,
-      "display": "—"
+      "display": "999"
     },
     "2027-09-13": {
-      "price": null,
+      "price": 999,
       "approx": true,
-      "display": "—"
+      "display": "999"
     },
     "2027-09-14": {
-      "price": null,
+      "price": 999,
       "approx": true,
-      "display": "—"
+      "display": "999"
     },
     "2027-09-15": {
-      "price": null,
+      "price": 999,
       "approx": true,
-      "display": "—"
+      "display": "999"
     },
     "2027-09-16": {
-      "price": null,
+      "price": 999,
       "approx": true,
-      "display": "—"
+      "display": "999"
     },
     "2027-09-17": {
-      "price": null,
+      "price": 999,
       "approx": true,
-      "display": "—"
+      "display": "999"
     },
     "2027-09-18": {
-      "price": null,
+      "price": 1100,
       "approx": true,
-      "display": "—"
+      "display": "1,1K"
     },
     "2027-09-19": {
-      "price": null,
+      "price": 999,
       "approx": true,
-      "display": "—"
+      "display": "999"
     },
     "2027-09-20": {
-      "price": null,
+      "price": 999,
       "approx": true,
-      "display": "—"
+      "display": "999"
     },
     "2027-09-21": {
-      "price": null,
+      "price": 999,
       "approx": true,
-      "display": "—"
+      "display": "999"
     },
     "2027-09-22": {
-      "price": null,
+      "price": 999,
       "approx": true,
-      "display": "—"
+      "display": "999"
     },
     "2027-09-23": {
-      "price": null,
+      "price": 999,
       "approx": true,
-      "display": "—"
+      "display": "999"
     },
     "2027-09-24": {
-      "price": null,
+      "price": 999,
       "approx": true,
-      "display": "—"
+      "display": "999"
     },
     "2027-09-25": {
-      "price": null,
+      "price": 1100,
       "approx": true,
-      "display": "—"
+      "display": "1,1K"
     },
     "2027-09-26": {
-      "price": null,
+      "price": 999,
       "approx": true,
-      "display": "—"
+      "display": "999"
     },
     "2027-09-27": {
-      "price": null,
+      "price": 999,
       "approx": true,
-      "display": "—"
+      "display": "999"
     },
     "2027-09-28": {
-      "price": null,
+      "price": 999,
       "approx": true,
-      "display": "—"
+      "display": "999"
     },
     "2027-09-29": {
-      "price": null,
+      "price": 999,
       "approx": true,
-      "display": "—"
+      "display": "999"
     },
     "2027-09-30": {
-      "price": null,
+      "price": 999,
       "approx": true,
-      "display": "—"
+      "display": "999"
     },
     "2027-10-01": {
       "price": 999,
