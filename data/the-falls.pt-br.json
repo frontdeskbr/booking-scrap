@@ -1,18 +1,13 @@
 {
   "name": "The Falls Hotel",
   "url": "https://www.booking.com/hotel/br/the-falls.pt-br.html",
-  "updatedAt": "2026-12-20T21:34:05.515Z",
+  "updatedAt": "2026-12-21T15:08:05.929Z",
   "currency": "BRL",
   "adults": 2,
   "rooms": 1,
   "nights": 1,
   "approximate": true,
   "rates": {
-    "2026-12-20": {
-      "price": 879,
-      "approx": true,
-      "display": "879"
-    },
     "2026-12-21": {
       "price": 879,
       "approx": true,
@@ -54,14 +49,14 @@
       "display": "950"
     },
     "2026-12-29": {
+      "price": 3100,
+      "approx": true,
+      "display": "3,1K"
+    },
+    "2026-12-30": {
       "price": 3200,
       "approx": true,
       "display": "3,2K"
-    },
-    "2026-12-30": {
-      "price": 3400,
-      "approx": true,
-      "display": "3,4K"
     },
     "2026-12-31": {
       "price": null,
@@ -74,9 +69,9 @@
       "display": "—"
     },
     "2027-01-02": {
-      "price": 978,
+      "price": 939,
       "approx": true,
-      "display": "978"
+      "display": "939"
     },
     "2027-01-03": {
       "price": 835,
@@ -89,9 +84,9 @@
       "display": "835"
     },
     "2027-01-05": {
-      "price": 835,
+      "price": 892,
       "approx": true,
-      "display": "835"
+      "display": "892"
     },
     "2027-01-06": {
       "price": 892,
@@ -99,9 +94,9 @@
       "display": "892"
     },
     "2027-01-07": {
-      "price": 892,
+      "price": 1100,
       "approx": true,
-      "display": "892"
+      "display": "1,1K"
     },
     "2027-01-08": {
       "price": 1200,
