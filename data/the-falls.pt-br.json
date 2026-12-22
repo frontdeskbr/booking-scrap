@@ -1,7 +1,7 @@
 {
   "name": "The Falls Hotel",
   "url": "https://www.booking.com/hotel/br/the-falls.pt-br.html",
-  "updatedAt": "2026-12-22T13:56:57.236Z",
+  "updatedAt": "2026-12-22T23:02:35.582Z",
   "currency": "BRL",
   "adults": 2,
   "rooms": 1,
@@ -9,9 +9,9 @@
   "approximate": true,
   "rates": {
     "2026-12-22": {
-      "price": 809,
+      "price": 758,
       "approx": true,
-      "display": "809"
+      "display": "758"
     },
     "2026-12-23": {
       "price": null,
@@ -64,14 +64,14 @@
       "display": "—"
     },
     "2027-01-02": {
-      "price": 939,
+      "price": 1000,
       "approx": true,
-      "display": "939"
+      "display": "1K"
     },
     "2027-01-03": {
-      "price": 835,
+      "price": 1000,
       "approx": true,
-      "display": "835"
+      "display": "1K"
     },
     "2027-01-04": {
       "price": 835,
@@ -159,19 +159,19 @@
       "display": "788"
     },
     "2027-01-21": {
-      "price": 886,
+      "price": 788,
       "approx": true,
-      "display": "886"
+      "display": "788"
     },
     "2027-01-22": {
-      "price": 886,
+      "price": 869,
       "approx": true,
-      "display": "886"
+      "display": "869"
     },
     "2027-01-23": {
-      "price": 860,
+      "price": 852,
       "approx": true,
-      "display": "860"
+      "display": "852"
     },
     "2027-01-24": {
       "price": 835,
@@ -199,14 +199,14 @@
       "display": "842"
     },
     "2027-01-29": {
-      "price": 886,
+      "price": 869,
       "approx": true,
-      "display": "886"
+      "display": "869"
     },
     "2027-01-30": {
-      "price": 860,
+      "price": 852,
       "approx": true,
-      "display": "860"
+      "display": "852"
     },
     "2027-01-31": {
       "price": 835,
@@ -269,14 +269,14 @@
       "display": "686"
     },
     "2027-02-12": {
-      "price": 804,
+      "price": 788,
       "approx": true,
-      "display": "804"
+      "display": "788"
     },
     "2027-02-13": {
-      "price": 759,
+      "price": 751,
       "approx": true,
-      "display": "759"
+      "display": "751"
     },
     "2027-02-14": {
       "price": 714,
@@ -304,14 +304,14 @@
       "display": "686"
     },
     "2027-02-19": {
-      "price": 804,
+      "price": 788,
       "approx": true,
-      "display": "804"
+      "display": "788"
     },
     "2027-02-20": {
-      "price": 759,
+      "price": 751,
       "approx": true,
-      "display": "759"
+      "display": "751"
     },
     "2027-02-21": {
       "price": 714,
@@ -339,14 +339,14 @@
       "display": "686"
     },
     "2027-02-26": {
-      "price": 804,
+      "price": 788,
       "approx": true,
-      "display": "804"
+      "display": "788"
     },
     "2027-02-27": {
-      "price": 759,
+      "price": 751,
       "approx": true,
-      "display": "759"
+      "display": "751"
     },
     "2027-02-28": {
       "price": 714,
