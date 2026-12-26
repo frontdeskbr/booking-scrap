@@ -1,7 +1,7 @@
 {
   "name": "Ilhas do Caribe",
   "url": "https://www.booking.com/hotel/br/ilhas-do-caribe.pt-br.html",
-  "updatedAt": "2026-12-26T12:58:22.240Z",
+  "updatedAt": "2026-12-26T21:47:18.741Z",
   "currency": "BRL",
   "adults": 2,
   "rooms": 1,
@@ -24,14 +24,14 @@
       "display": "982"
     },
     "2026-12-29": {
-      "price": 1600,
+      "price": 1500,
       "approx": true,
-      "display": "1,6K"
+      "display": "1,5K"
     },
     "2026-12-30": {
-      "price": 1900,
+      "price": 1700,
       "approx": true,
-      "display": "1,9K"
+      "display": "1,7K"
     },
     "2026-12-31": {
       "price": null,
