@@ -1,7 +1,7 @@
 {
   "name": "The Falls Hotel",
   "url": "https://www.booking.com/hotel/br/the-falls.pt-br.html",
-  "updatedAt": "2026-12-27T22:13:46.067Z",
+  "updatedAt": "2026-12-28T06:19:43.817Z",
   "currency": "BRL",
   "adults": 2,
   "rooms": 1,
@@ -14,19 +14,19 @@
       "display": "—"
     },
     "2026-12-28": {
-      "price": 914,
+      "price": null,
       "approx": true,
-      "display": "914"
+      "display": "—"
     },
     "2026-12-29": {
-      "price": 2000,
+      "price": null,
       "approx": true,
-      "display": "2K"
+      "display": "—"
     },
     "2026-12-30": {
-      "price": 2500,
+      "price": null,
       "approx": true,
-      "display": "2,5K"
+      "display": "—"
     },
     "2026-12-31": {
       "price": null,
@@ -39,154 +39,154 @@
       "display": "—"
     },
     "2027-01-02": {
-      "price": 1200,
+      "price": null,
       "approx": true,
-      "display": "1,2K"
+      "display": "—"
     },
     "2027-01-03": {
-      "price": 1000,
+      "price": null,
       "approx": true,
-      "display": "1K"
+      "display": "—"
     },
     "2027-01-04": {
-      "price": 835,
+      "price": null,
       "approx": true,
-      "display": "835"
+      "display": "—"
     },
     "2027-01-05": {
-      "price": 1100,
+      "price": null,
       "approx": true,
-      "display": "1,1K"
+      "display": "—"
     },
     "2027-01-06": {
-      "price": 892,
+      "price": null,
       "approx": true,
-      "display": "892"
+      "display": "—"
     },
     "2027-01-07": {
-      "price": 1100,
+      "price": null,
       "approx": true,
-      "display": "1,1K"
+      "display": "—"
     },
     "2027-01-08": {
-      "price": 1200,
+      "price": null,
       "approx": true,
-      "display": "1,2K"
+      "display": "—"
     },
     "2027-01-09": {
-      "price": 1200,
+      "price": null,
       "approx": true,
-      "display": "1,2K"
+      "display": "—"
     },
     "2027-01-10": {
-      "price": 1100,
+      "price": null,
       "approx": true,
-      "display": "1,1K"
+      "display": "—"
     },
     "2027-01-11": {
-      "price": 835,
+      "price": null,
       "approx": true,
-      "display": "835"
+      "display": "—"
     },
     "2027-01-12": {
-      "price": 835,
+      "price": null,
       "approx": true,
-      "display": "835"
+      "display": "—"
     },
     "2027-01-13": {
-      "price": 835,
+      "price": null,
       "approx": true,
-      "display": "835"
+      "display": "—"
     },
     "2027-01-14": {
-      "price": 835,
+      "price": null,
       "approx": true,
-      "display": "835"
+      "display": "—"
     },
     "2027-01-15": {
-      "price": 1000,
+      "price": null,
       "approx": true,
-      "display": "1K"
+      "display": "—"
     },
     "2027-01-16": {
-      "price": 936,
+      "price": null,
       "approx": true,
-      "display": "936"
+      "display": "—"
     },
     "2027-01-17": {
-      "price": 835,
+      "price": null,
       "approx": true,
-      "display": "835"
+      "display": "—"
     },
     "2027-01-18": {
-      "price": 788,
+      "price": null,
       "approx": true,
-      "display": "788"
+      "display": "—"
     },
     "2027-01-19": {
-      "price": 788,
+      "price": null,
       "approx": true,
-      "display": "788"
+      "display": "—"
     },
     "2027-01-20": {
-      "price": 788,
+      "price": null,
       "approx": true,
-      "display": "788"
+      "display": "—"
     },
     "2027-01-21": {
-      "price": 788,
+      "price": null,
       "approx": true,
-      "display": "788"
+      "display": "—"
     },
     "2027-01-22": {
-      "price": 869,
+      "price": null,
       "approx": true,
-      "display": "869"
+      "display": "—"
     },
     "2027-01-23": {
-      "price": 852,
+      "price": null,
       "approx": true,
-      "display": "852"
+      "display": "—"
     },
     "2027-01-24": {
-      "price": 835,
+      "price": null,
       "approx": true,
-      "display": "835"
+      "display": "—"
     },
     "2027-01-25": {
-      "price": 788,
+      "price": null,
       "approx": true,
-      "display": "788"
+      "display": "—"
     },
     "2027-01-26": {
-      "price": 842,
+      "price": null,
       "approx": true,
-      "display": "842"
+      "display": "—"
     },
     "2027-01-27": {
-      "price": 842,
+      "price": null,
       "approx": true,
-      "display": "842"
+      "display": "—"
     },
     "2027-01-28": {
-      "price": 842,
+      "price": null,
       "approx": true,
-      "display": "842"
+      "display": "—"
     },
     "2027-01-29": {
-      "price": 869,
+      "price": null,
       "approx": true,
-      "display": "869"
+      "display": "—"
     },
     "2027-01-30": {
-      "price": 852,
+      "price": null,
       "approx": true,
-      "display": "852"
+      "display": "—"
     },
     "2027-01-31": {
-      "price": 835,
+      "price": null,
       "approx": true,
-      "display": "835"
+      "display": "—"
     },
     "2027-02-01": {
       "price": 686,
@@ -634,129 +634,129 @@
       "display": "673"
     },
     "2027-05-01": {
-      "price": 660,
+      "price": null,
       "approx": true,
-      "display": "660"
+      "display": "—"
     },
     "2027-05-02": {
-      "price": 547,
+      "price": null,
       "approx": true,
-      "display": "547"
+      "display": "—"
     },
     "2027-05-03": {
-      "price": 547,
+      "price": null,
       "approx": true,
-      "display": "547"
+      "display": "—"
     },
     "2027-05-04": {
-      "price": 547,
+      "price": null,
       "approx": true,
-      "display": "547"
+      "display": "—"
     },
     "2027-05-05": {
-      "price": 547,
+      "price": null,
       "approx": true,
-      "display": "547"
+      "display": "—"
     },
     "2027-05-06": {
-      "price": 547,
+      "price": null,
       "approx": true,
-      "display": "547"
+      "display": "—"
     },
     "2027-05-07": {
-      "price": 660,
+      "price": null,
       "approx": true,
-      "display": "660"
+      "display": "—"
     },
     "2027-05-08": {
-      "price": 660,
+      "price": null,
       "approx": true,
-      "display": "660"
+      "display": "—"
     },
     "2027-05-09": {
-      "price": 547,
+      "price": null,
       "approx": true,
-      "display": "547"
+      "display": "—"
     },
     "2027-05-10": {
-      "price": 547,
+      "price": null,
       "approx": true,
-      "display": "547"
+      "display": "—"
     },
     "2027-05-11": {
-      "price": 547,
+      "price": null,
       "approx": true,
-      "display": "547"
+      "display": "—"
     },
     "2027-05-12": {
-      "price": 547,
+      "price": null,
       "approx": true,
-      "display": "547"
+      "display": "—"
     },
     "2027-05-13": {
-      "price": 547,
+      "price": null,
       "approx": true,
-      "display": "547"
+      "display": "—"
     },
     "2027-05-14": {
-      "price": 660,
+      "price": null,
       "approx": true,
-      "display": "660"
+      "display": "—"
     },
     "2027-05-15": {
-      "price": 660,
+      "price": null,
       "approx": true,
-      "display": "660"
+      "display": "—"
     },
     "2027-05-16": {
-      "price": 547,
+      "price": null,
       "approx": true,
-      "display": "547"
+      "display": "—"
     },
     "2027-05-17": {
-      "price": 547,
+      "price": null,
       "approx": true,
-      "display": "547"
+      "display": "—"
     },
     "2027-05-18": {
-      "price": 547,
+      "price": null,
       "approx": true,
-      "display": "547"
+      "display": "—"
     },
     "2027-05-19": {
-      "price": 547,
+      "price": null,
       "approx": true,
-      "display": "547"
+      "display": "—"
     },
     "2027-05-20": {
-      "price": 547,
+      "price": null,
       "approx": true,
-      "display": "547"
+      "display": "—"
     },
     "2027-05-21": {
-      "price": 660,
+      "price": null,
       "approx": true,
-      "display": "660"
+      "display": "—"
     },
     "2027-05-22": {
-      "price": 660,
+      "price": null,
       "approx": true,
-      "display": "660"
+      "display": "—"
     },
     "2027-05-23": {
-      "price": 547,
+      "price": null,
       "approx": true,
-      "display": "547"
+      "display": "—"
     },
     "2027-05-24": {
-      "price": 547,
+      "price": null,
       "approx": true,
-      "display": "547"
+      "display": "—"
     },
     "2027-05-25": {
-      "price": 547,
+      "price": null,
       "approx": true,
-      "display": "547"
+      "display": "—"
     },
     "2027-05-26": {
       "price": null,
@@ -779,14 +779,14 @@
       "display": "—"
     },
     "2027-05-30": {
-      "price": 547,
+      "price": null,
       "approx": true,
-      "display": "547"
+      "display": "—"
     },
     "2027-05-31": {
-      "price": 547,
+      "price": null,
       "approx": true,
-      "display": "547"
+      "display": "—"
     },
     "2027-06-01": {
       "price": 495,
