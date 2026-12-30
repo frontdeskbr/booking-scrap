@@ -1,7 +1,7 @@
 {
   "name": "Ilhas do Caribe",
   "url": "https://www.booking.com/hotel/br/ilhas-do-caribe.pt-br.html",
-  "updatedAt": "2026-12-30T14:27:31.560Z",
+  "updatedAt": "2026-12-30T23:37:55.445Z",
   "currency": "BRL",
   "adults": 2,
   "rooms": 1,
@@ -9,9 +9,9 @@
   "approximate": true,
   "rates": {
     "2026-12-30": {
-      "price": 3700,
+      "price": null,
       "approx": true,
-      "display": "3,7K"
+      "display": "—"
     },
     "2026-12-31": {
       "price": null,
@@ -19,74 +19,74 @@
       "display": "—"
     },
     "2027-01-01": {
-      "price": 2400,
+      "price": 1500,
       "approx": true,
-      "display": "2,4K"
+      "display": "1,5K"
     },
     "2027-01-02": {
-      "price": 1200,
+      "price": 1500,
       "approx": true,
-      "display": "1,2K"
+      "display": "1,5K"
     },
     "2027-01-03": {
-      "price": 798,
+      "price": 758,
       "approx": true,
-      "display": "798"
+      "display": "758"
     },
     "2027-01-04": {
-      "price": 958,
+      "price": 910,
       "approx": true,
-      "display": "958"
+      "display": "910"
     },
     "2027-01-05": {
-      "price": 958,
+      "price": 910,
       "approx": true,
-      "display": "958"
+      "display": "910"
     },
     "2027-01-06": {
-      "price": 958,
+      "price": 910,
       "approx": true,
-      "display": "958"
+      "display": "910"
     },
     "2027-01-07": {
-      "price": 958,
+      "price": 910,
       "approx": true,
-      "display": "958"
+      "display": "910"
     },
     "2027-01-08": {
-      "price": 995,
+      "price": 945,
       "approx": true,
-      "display": "995"
+      "display": "945"
     },
     "2027-01-09": {
+      "price": 972,
+      "approx": true,
+      "display": "972"
+    },
+    "2027-01-10": {
+      "price": 947,
+      "approx": true,
+      "display": "947"
+    },
+    "2027-01-11": {
       "price": 1000,
       "approx": true,
       "display": "1K"
     },
-    "2027-01-10": {
-      "price": 996,
-      "approx": true,
-      "display": "996"
-    },
-    "2027-01-11": {
-      "price": 1100,
-      "approx": true,
-      "display": "1,1K"
-    },
     "2027-01-12": {
-      "price": 1100,
+      "price": 1000,
       "approx": true,
-      "display": "1,1K"
+      "display": "1K"
     },
     "2027-01-13": {
-      "price": 1200,
+      "price": 1000,
       "approx": true,
-      "display": "1,2K"
+      "display": "1K"
     },
     "2027-01-14": {
-      "price": 1100,
+      "price": 1000,
       "approx": true,
-      "display": "1,1K"
+      "display": "1K"
     },
     "2027-01-15": {
       "price": 1300,
