@@ -1,37 +1,32 @@
 {
   "name": "Transamerica Prime Guarujá",
   "url": "https://www.booking.com/hotel/br/transamerica-prime-guaruja.pt-br.html",
-  "updatedAt": "2026-12-30T06:15:47.311Z",
+  "updatedAt": "2026-12-30T14:27:10.968Z",
   "currency": "BRL",
   "adults": 2,
   "rooms": 1,
   "nights": 1,
   "approximate": true,
   "rates": {
-    "2026-12-29": {
-      "price": 2600,
-      "approx": true,
-      "display": "2,6K"
-    },
     "2026-12-30": {
-      "price": 3300,
+      "price": 2300,
       "approx": true,
-      "display": "3,3K"
+      "display": "2,3K"
     },
     "2026-12-31": {
-      "price": 6800,
+      "price": 5800,
       "approx": true,
-      "display": "6,8K"
+      "display": "5,8K"
     },
     "2027-01-01": {
-      "price": 3300,
+      "price": 2300,
       "approx": true,
-      "display": "3,3K"
+      "display": "2,3K"
     },
     "2027-01-02": {
-      "price": 2800,
+      "price": 2300,
       "approx": true,
-      "display": "2,8K"
+      "display": "2,3K"
     },
     "2027-01-03": {
       "price": 1600,
