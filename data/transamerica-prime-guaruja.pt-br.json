@@ -1,18 +1,13 @@
 {
   "name": "Transamerica Prime Guarujá",
   "url": "https://www.booking.com/hotel/br/transamerica-prime-guaruja.pt-br.html",
-  "updatedAt": "2026-12-31T23:33:38.417Z",
+  "updatedAt": "2027-01-01T06:48:33.297Z",
   "currency": "BRL",
   "adults": 2,
   "rooms": 1,
   "nights": 1,
   "approximate": true,
   "rates": {
-    "2026-12-31": {
-      "price": null,
-      "approx": true,
-      "display": "—"
-    },
     "2027-01-01": {
       "price": 2300,
       "approx": true,
@@ -1682,6 +1677,161 @@
       "price": 1100,
       "approx": true,
       "display": "1,1K"
+    },
+    "2027-12-01": {
+      "price": 1100,
+      "approx": true,
+      "display": "1,1K"
+    },
+    "2027-12-02": {
+      "price": 1100,
+      "approx": true,
+      "display": "1,1K"
+    },
+    "2027-12-03": {
+      "price": 1100,
+      "approx": true,
+      "display": "1,1K"
+    },
+    "2027-12-04": {
+      "price": 1300,
+      "approx": true,
+      "display": "1,3K"
+    },
+    "2027-12-05": {
+      "price": 1100,
+      "approx": true,
+      "display": "1,1K"
+    },
+    "2027-12-06": {
+      "price": 1100,
+      "approx": true,
+      "display": "1,1K"
+    },
+    "2027-12-07": {
+      "price": 1100,
+      "approx": true,
+      "display": "1,1K"
+    },
+    "2027-12-08": {
+      "price": 1100,
+      "approx": true,
+      "display": "1,1K"
+    },
+    "2027-12-09": {
+      "price": 1100,
+      "approx": true,
+      "display": "1,1K"
+    },
+    "2027-12-10": {
+      "price": 1100,
+      "approx": true,
+      "display": "1,1K"
+    },
+    "2027-12-11": {
+      "price": 1300,
+      "approx": true,
+      "display": "1,3K"
+    },
+    "2027-12-12": {
+      "price": 1400,
+      "approx": true,
+      "display": "1,4K"
+    },
+    "2027-12-13": {
+      "price": 1400,
+      "approx": true,
+      "display": "1,4K"
+    },
+    "2027-12-14": {
+      "price": 1400,
+      "approx": true,
+      "display": "1,4K"
+    },
+    "2027-12-15": {
+      "price": 1400,
+      "approx": true,
+      "display": "1,4K"
+    },
+    "2027-12-16": {
+      "price": 1400,
+      "approx": true,
+      "display": "1,4K"
+    },
+    "2027-12-17": {
+      "price": 1400,
+      "approx": true,
+      "display": "1,4K"
+    },
+    "2027-12-18": {
+      "price": 1600,
+      "approx": true,
+      "display": "1,6K"
+    },
+    "2027-12-19": {
+      "price": 1600,
+      "approx": true,
+      "display": "1,6K"
+    },
+    "2027-12-20": {
+      "price": 1600,
+      "approx": true,
+      "display": "1,6K"
+    },
+    "2027-12-21": {
+      "price": 1600,
+      "approx": true,
+      "display": "1,6K"
+    },
+    "2027-12-22": {
+      "price": 1600,
+      "approx": true,
+      "display": "1,6K"
+    },
+    "2027-12-23": {
+      "price": 1600,
+      "approx": true,
+      "display": "1,6K"
+    },
+    "2027-12-24": {
+      "price": 1700,
+      "approx": true,
+      "display": "1,7K"
+    },
+    "2027-12-25": {
+      "price": 1700,
+      "approx": true,
+      "display": "1,7K"
+    },
+    "2027-12-26": {
+      "price": 1600,
+      "approx": true,
+      "display": "1,6K"
+    },
+    "2027-12-27": {
+      "price": 1600,
+      "approx": true,
+      "display": "1,6K"
+    },
+    "2027-12-28": {
+      "price": 1600,
+      "approx": true,
+      "display": "1,6K"
+    },
+    "2027-12-29": {
+      "price": 1600,
+      "approx": true,
+      "display": "1,6K"
+    },
+    "2027-12-30": {
+      "price": 1700,
+      "approx": true,
+      "display": "1,7K"
+    },
+    "2027-12-31": {
+      "price": 2300,
+      "approx": true,
+      "display": "2,3K"
     }
   }
 }
